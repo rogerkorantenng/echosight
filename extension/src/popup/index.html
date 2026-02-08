@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EchoSight</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="popup">
+      <header class="header">
+        <div class="logo">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="logo-icon">
+            <circle cx="12" cy="12" r="10" fill="#f97316" opacity="0.2" />
+            <circle cx="12" cy="12" r="6" fill="#f97316" opacity="0.4" />
+            <circle cx="12" cy="12" r="3" fill="#f97316" />
+          </svg>
+          <span class="logo-text">EchoSight</span>
+        </div>
+        <a href="#" class="settings-btn" id="settings-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="3" />
+            <path
+              d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"
+            />
+          </svg>
+        </a>
+      </header>
+
+      <main class="content">
+        <div class="status" id="status">
+          <div class="status-indicator ready"></div>
+          <span class="status-text">Ready</span>
+        </div>
+
+        <button class="voice-button" id="voice-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="mic-icon">
+            <path
+              d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"
+            />
+            <path
+              d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"
+            />
+          </svg>
+          <span class="voice-text">Push to Talk</span>
+        </button>
+
+        <p class="hint">Press <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>E</kbd> anywhere</p>
+
+        <div class="quick-commands">
+          <h3>Quick Commands</h3>
+          <ul>
+            <li><button class="command-btn" data-command="describe this page">Describe Page</button></li>
+            <li><button class="command-btn" data-command="read the main content">Read Content</button></li>
+            <li><button class="command-btn" data-command="list all buttons">List Buttons</button></li>
+            <li><button class="command-btn" data-command="scroll down">Scroll Down</button></li>
+          </ul>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <a href="#" id="dashboard-link" class="dashboard-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <path d="M3 9h18M9 21V9" />
+          </svg>
+          Open Dashboard
+        </a>
+      </footer>
+    </div>
+
+    <script src="./popup.ts" type="module"></script>
+  </body>
+</html>
